@@ -9,5 +9,9 @@
     <string name="tanggal1">Tanggal</string>
     <string name="required_filed">required_filed</string>
     <string name="btn_submit">Submit</string>
+    <string name="delete">Hapus</string>
+    <string name="update">Edit</string>
+    <string name="detail_siswa">Detail_Siswa</string>
+    <string name="edit_siswa">Edit_Siswa</string>
 
 </resources>
