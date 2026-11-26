@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">MyDataSiswa</string>
+    <string name="back">back</string>
+    <string name="nama">Nama Siswa*</string>
+    <string name="Alamat">Alamat</string>
+    <string name="telepon">Telepon</string>
+
+</resources>
