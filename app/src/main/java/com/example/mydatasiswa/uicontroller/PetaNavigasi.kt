@@ -64,6 +64,14 @@ fun HostNavigasi(
                 type = NavType.IntType
             })
         ) {
+            DetailSiswaScreen(
+                navigateToEditItem = {
+                    navController.navigate("${DestinasiEdit.route}/$it")
+                },
+                navigateBack = {
+                    navController.navigate(DestinasiHome.route)
+                }
+            )
         }
 
         composable(
